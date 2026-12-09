@@ -1,4 +1,4 @@
+# Crawling stays open on purpose: Google has to fetch these pages to see
+# the noindex header in _headers. A Disallow here would leave them indexed.
 User-agent: *
-Disallow: /thank-you.html
-
-Sitemap: https://nickpoole.dev/sitemap.xml
+Allow: /

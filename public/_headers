@@ -1,0 +1,6 @@
+# Legacy archive of the pre-2026 site, kept live at
+# nick-poole-d3velop.netlify.app and linked from nickpoole.dev/legacy.
+# It must never compete with nickpoole.dev in search, so every response
+# (HTML, images, PDFs) carries a noindex header.
+/*
+  X-Robots-Tag: noindex
